@@ -1,0 +1,46 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+
+header {
+    background: #176b45;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 14px;
+}
+
+#map {
+    width: 95%;
+    height: 75vh;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+}
+
+@media (max-width: 600px) {
+    header h2 {
+        font-size: 20px;
+    }
+
+    #map {
+        height: 70vh;
+    }
+}
